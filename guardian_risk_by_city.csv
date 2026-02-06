@@ -1,0 +1,11 @@
+city,event_count,avg_risk_score,total_financial_loss
+Jaipur,69,0.676,21127112
+Bangalore,45,0.672,108807481
+Delhi,28,0.6,2102792
+Ahmedabad,48,0.574,48582377
+Hyderabad,51,0.56,36124900
+Chennai,8,0.47,2396464
+Lucknow,16,0.468,775691
+Mumbai,17,0.46,1958360
+Pune,7,0.445,2878627
+Kolkata,11,0.404,3884813

@@ -1,0 +1,7 @@
+,event_id,risk_score,risk_score,cluster_size,estimated_financial_loss
+,count,mean,max,mean,sum
+category,,,,,
+fraud,99,0.618,0.895,15.253,211128511
+protest,76,0.489,0.65,18.066,0
+scam,30,0.48,0.684,8.867,17510106
+violence,95,0.671,0.799,24.6,0

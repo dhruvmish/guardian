@@ -1,0 +1,301 @@
+event_id,timestamp,city,text_content,category,estimated_financial_loss,victim_type,media_present,sentiment_score,cluster_id
+EVT_0296,2026-01-31 00:10:32.899886,Jaipur,Investigation ongoing for violence case in Jaipur,violence,0,elderly,True,-0.30922190985571496,-1
+EVT_0224,2026-01-31 00:10:32.899886,Kolkata,Investigation ongoing for scam case in Kolkata,scam,772829,student,True,0.08288588488601079,-1
+EVT_0291,2026-01-31 00:10:32.899886,Chennai,Investigation ongoing for scam case in Chennai,scam,667447,student,False,0.1945087872049298,-1
+EVT_0261,2026-01-31 02:10:32.899886,Chennai,Complaint filed regarding scam in Chennai,scam,58619,elderly,False,-0.17247745489070176,-1
+EVT_0267,2026-01-31 05:10:32.899886,Lucknow,Incident reported in Lucknow,violence,0,elderly,False,0.48179546147789387,-1
+EVT_0265,2026-01-31 06:10:32.899886,Ahmedabad,Investigation ongoing for scam case in Ahmedabad,scam,571959,student,True,-0.9225516842131913,-1
+EVT_0289,2026-01-31 06:10:32.899886,Chennai,Complaint filed regarding protest in Chennai,protest,0,general,True,0.07423117327514595,-1
+EVT_0125,2026-01-31 08:11:32.899886,Mumbai,Protest march at Mumbai on 2026-02-02. Join us for justice! Urgent!,protest,0,general,True,-0.29537488723662325,7
+EVT_0123,2026-01-31 08:11:32.899886,Mumbai,Protest march at Mumbai on 2026-02-02. Join us for justice!...,protest,0,general,True,0.23351862115899685,7
+EVT_0127,2026-01-31 08:12:32.899886,Mumbai,Protest march at Mumbai on 2026-02-02. Join us for justice!...,protest,0,elderly,False,0.2829811096291442,7
+EVT_0122,2026-01-31 08:18:32.899886,Mumbai,Protest march at Mumbai on 2026-02-02. Join us for justice! Please share.,protest,0,general,False,-0.20928828916433873,7
+EVT_0126,2026-01-31 08:20:32.899886,Mumbai,Protest march at Mumbai on 2026-02-02. Join us for justice! ,protest,0,general,False,-0.24078094518598914,7
+EVT_0129,2026-01-31 08:34:32.899886,Mumbai,Protest march at Mumbai on 2026-02-02. Join us for justice!...,protest,0,general,False,0.019679146511654977,7
+EVT_0124,2026-01-31 08:34:32.899886,Mumbai,Protest march at Mumbai on 2026-02-02. Join us for justice! Please share.,protest,0,general,False,0.04585463148441504,7
+EVT_0128,2026-01-31 08:49:32.899886,Mumbai,Protest march at Mumbai on 2026-02-02. Join us for justice!...,protest,0,elderly,False,0.19255755131579977,7
+EVT_0226,2026-01-31 09:10:32.899886,Jaipur,Alert: violence activity detected in Jaipur,violence,0,elderly,True,-0.7421080376356348,-1
+EVT_0295,2026-01-31 10:10:32.899886,Jaipur,Investigation ongoing for protest case in Jaipur,protest,0,elderly,True,0.2952041901551816,-1
+EVT_0255,2026-01-31 10:10:32.899886,Mumbai,Complaint filed regarding scam in Mumbai,scam,2752,elderly,False,-0.6452059492088296,-1
+EVT_0293,2026-01-31 12:10:32.899886,Mumbai,Investigation ongoing for violence case in Mumbai,violence,0,elderly,False,0.19443896655315895,-1
+EVT_0241,2026-01-31 13:10:32.899886,Chennai,Complaint filed regarding fraud in Chennai,fraud,813898,elderly,False,-0.7859124068879995,-1
+EVT_0228,2026-01-31 16:10:32.899886,Bangalore,Complaint filed regarding fraud in Bangalore,fraud,995514,elderly,True,0.00555512321652718,-1
+EVT_0077,2026-01-31 16:18:32.899886,Jaipur,Your KYC will expire! Update immediately at telegram.me/group or account blocked ,fraud,1185483,student,False,-0.6625886683681081,4
+EVT_0078,2026-01-31 16:18:32.899886,Jaipur,Your KYC will expire! Update immediately at telegram.me/group or account blocked!!,fraud,2600992,elderly,True,-0.2049287723338793,4
+EVT_0072,2026-01-31 16:21:32.899886,Jaipur,Your KYC will expire! Update immediately at telegram.me/group or account blocked!!,fraud,2592202,general,True,-0.24314215113890147,4
+EVT_0075,2026-01-31 16:30:32.899886,Jaipur,Your KYC will expire! Update immediately at telegram.me/group or account blocked!!,fraud,1320177,student,True,-0.5161101291842602,4
+EVT_0076,2026-01-31 16:32:32.899886,Jaipur,Your KYC will expire! Update immediately at telegram.me/group or account blocked Please share.,fraud,1516685,general,False,-0.43326560609921205,4
+EVT_0074,2026-01-31 16:34:32.899886,Jaipur,Your KYC will expire! Update immediately at telegram.me/group or account blocked,fraud,1589751,elderly,True,-0.4245967880315264,4
+EVT_0073,2026-01-31 16:35:32.899886,Jaipur,Your KYC will expire! Update immediately at telegram.me/group or account blocked!!,fraud,1637385,student,False,-0.5509755822116185,4
+EVT_0071,2026-01-31 16:42:32.899886,Jaipur,Your KYC will expire! Update immediately at telegram.me/group or account blocked,fraud,3689783,general,False,-0.7900815861188099,4
+EVT_0070,2026-01-31 16:48:32.899886,Jaipur,Your KYC will expire! Update immediately at telegram.me/group or account blocked!!,fraud,4334189,general,False,-0.6794114385384811,4
+EVT_0251,2026-01-31 21:10:32.899886,Delhi,Alert: scam activity detected in Delhi,scam,576785,elderly,False,0.06358141117936289,-1
+EVT_0281,2026-01-31 22:10:32.899886,Delhi,Incident reported in Delhi,fraud,253193,general,False,-0.10267602352672367,-1
+EVT_0280,2026-01-31 23:10:32.899886,Hyderabad,Incident reported in Hyderabad,scam,474967,student,False,0.30619755275086313,-1
+EVT_0248,2026-02-01 01:10:32.899886,Delhi,Alert: violence activity detected in Delhi,violence,0,general,True,-0.5173932997532424,-1
+EVT_0287,2026-02-01 01:10:32.899886,Lucknow,Investigation ongoing for violence case in Lucknow,violence,0,elderly,True,-0.7334716842123452,-1
+EVT_0081,2026-02-01 03:10:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details!!",fraud,4418169,elderly,True,-0.36376049726811016,5
+EVT_0083,2026-02-01 03:10:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details...",fraud,2616798,elderly,False,-0.7270611999187209,5
+EVT_0088,2026-02-01 03:10:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details",fraud,3107501,general,True,-0.4425614495048468,5
+EVT_0095,2026-02-01 03:13:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details",fraud,164810,student,False,-0.423662078761427,5
+EVT_0093,2026-02-01 03:13:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details Please share.",fraud,1345201,general,False,-0.4441769181539545,5
+EVT_0079,2026-02-01 03:21:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details!!",fraud,4161032,general,False,-0.7289396126397721,5
+EVT_0089,2026-02-01 03:22:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details ",fraud,4500893,elderly,False,-0.535192238808989,5
+EVT_0086,2026-02-01 03:23:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details!!",fraud,4470657,general,False,-0.4668185749684216,5
+EVT_0092,2026-02-01 03:26:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details Urgent!",fraud,1708412,elderly,True,-0.7850926861744347,5
+EVT_0091,2026-02-01 03:26:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details",fraud,274485,student,False,-0.3501133367452377,5
+EVT_0085,2026-02-01 03:26:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details",fraud,4349159,general,True,-0.7926810331082688,5
+EVT_0082,2026-02-01 03:32:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details ",fraud,722452,student,True,-0.5276454663168488,5
+EVT_0096,2026-02-01 03:37:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details Please share.",fraud,1874587,student,False,-0.6680586958495487,5
+EVT_0087,2026-02-01 03:43:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details",fraud,1977309,elderly,False,-0.2973566559203965,5
+EVT_0090,2026-02-01 03:44:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details!!",fraud,1175515,student,True,-0.35740631968019837,5
+EVT_0084,2026-02-01 03:46:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details ",fraud,2275468,elderly,False,-0.7723270559471823,5
+EVT_0080,2026-02-01 03:47:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details ",fraud,1544854,general,False,-0.4491470780439754,5
+EVT_0094,2026-02-01 03:48:32.899886,Ahmedabad,"Earn ₹50,000 daily from home! WhatsApp 9876543210 for details ",fraud,4782265,student,True,-0.5914128932280951,5
+EVT_0258,2026-02-01 04:10:32.899886,Hyderabad,Incident reported in Hyderabad,protest,0,elderly,False,-0.6535772336594379,-1
+EVT_0272,2026-02-01 04:10:32.899886,Lucknow,Alert: violence activity detected in Lucknow,violence,0,general,True,0.144478376932903,-1
+EVT_0218,2026-02-01 04:10:32.899886,Ahmedabad,Alert: protest activity detected in Ahmedabad,protest,0,student,False,0.46719910284822186,-1
+EVT_0235,2026-02-01 05:10:32.899886,Hyderabad,Complaint filed regarding fraud in Hyderabad,fraud,671646,student,False,-0.4019849403099153,-1
+EVT_0292,2026-02-01 07:10:32.899886,Ahmedabad,Alert: protest activity detected in Ahmedabad,protest,0,student,True,0.2661110665208326,-1
+EVT_0268,2026-02-01 07:10:32.899886,Jaipur,Incident reported in Jaipur,protest,0,general,False,0.11015674769249117,-1
+EVT_0299,2026-02-01 09:10:32.899886,Ahmedabad,Incident reported in Ahmedabad,scam,400380,general,True,-0.375852513607589,-1
+EVT_0222,2026-02-01 10:10:32.899886,Lucknow,Investigation ongoing for protest case in Lucknow,protest,0,elderly,True,-0.6707889996209562,-1
+EVT_0257,2026-02-01 13:10:32.899886,Bangalore,Investigation ongoing for violence case in Bangalore,violence,0,student,True,-0.9434836730893164,-1
+EVT_0250,2026-02-01 15:10:32.899886,Mumbai,Investigation ongoing for scam case in Mumbai,scam,665857,student,True,-0.08805276125662753,-1
+EVT_0285,2026-02-01 17:10:32.899886,Ahmedabad,Incident reported in Ahmedabad,protest,0,student,True,-0.9464609259292154,-1
+EVT_0286,2026-02-01 20:10:32.899886,Mumbai,Incident reported in Mumbai,fraud,304260,elderly,True,-0.5245283124765194,-1
+EVT_0243,2026-02-01 21:10:32.899886,Mumbai,Alert: violence activity detected in Mumbai,violence,0,general,True,-0.7031666574555917,-1
+EVT_0216,2026-02-01 21:10:32.899886,Delhi,Investigation ongoing for fraud case in Delhi,fraud,265417,general,False,-0.016337519483594187,-1
+EVT_0269,2026-02-02 00:10:32.899886,Bangalore,Alert: scam activity detected in Bangalore,scam,505860,student,True,0.40059251018046105,-1
+EVT_0238,2026-02-02 03:10:32.899886,Mumbai,Alert: violence activity detected in Mumbai,violence,0,general,True,-0.47793779065960407,-1
+EVT_0209,2026-02-02 04:10:32.899886,Kolkata,Complaint filed regarding violence in Kolkata,violence,0,elderly,False,-0.49657150943885897,-1
+EVT_0232,2026-02-02 05:10:32.899886,Chennai,Investigation ongoing for violence case in Chennai,violence,0,elderly,False,0.08524058105866938,-1
+EVT_0247,2026-02-02 05:10:32.899886,Mumbai,Alert: scam activity detected in Mumbai,scam,841111,student,True,-0.006618814563488895,-1
+EVT_0217,2026-02-02 07:10:32.899886,Lucknow,Alert: fraud activity detected in Lucknow,fraud,121834,student,False,-0.15883996527819155,-1
+EVT_0283,2026-02-02 09:10:32.899886,Ahmedabad,Incident reported in Ahmedabad,violence,0,general,False,0.159662924846943,-1
+EVT_0237,2026-02-02 13:10:32.899886,Pune,Incident reported in Pune,scam,276416,general,True,-0.5639899369363728,-1
+EVT_0244,2026-02-02 14:10:32.899886,Lucknow,Incident reported in Lucknow,violence,0,student,True,-0.6623182308168145,-1
+EVT_0274,2026-02-02 14:10:32.899886,Kolkata,Complaint filed regarding fraud in Kolkata,fraud,660396,general,False,-0.4442659195964376,-1
+EVT_0150,2026-02-02 17:10:32.899886,Hyderabad,Government subsidy scheme! Send ₹5000 to 9876543210 to claim ₹2 lakhs,fraud,4662238,elderly,True,-0.6955725847704434,10
+EVT_0234,2026-02-02 17:10:32.899886,Kolkata,Alert: scam activity detected in Kolkata,scam,758700,general,False,-0.14675875689953988,-1
+EVT_0151,2026-02-02 17:17:32.899886,Hyderabad,Government subsidy scheme! Send ₹5000 to 9876543210 to claim ₹2 lakhs,fraud,3033797,elderly,False,-0.6540433993398328,10
+EVT_0144,2026-02-02 17:20:32.899886,Hyderabad,Government subsidy scheme! Send ₹5000 to 9876543210 to claim ₹2 lakhs...,fraud,4108781,elderly,False,-0.5523162639646628,10
+EVT_0145,2026-02-02 17:21:32.899886,Hyderabad,Government subsidy scheme! Send ₹5000 to 9876543210 to claim ₹2 lakhs...,fraud,4435985,elderly,True,-0.582470485690237,10
+EVT_0149,2026-02-02 17:24:32.899886,Hyderabad,Government subsidy scheme! Send ₹5000 to 9876543210 to claim ₹2 lakhs Urgent!,fraud,392971,elderly,False,-0.7409267242466439,10
+EVT_0147,2026-02-02 17:26:32.899886,Hyderabad,Government subsidy scheme! Send ₹5000 to 9876543210 to claim ₹2 lakhs!!,fraud,1213657,general,False,-0.6751686246024516,10
+EVT_0143,2026-02-02 17:37:32.899886,Hyderabad,Government subsidy scheme! Send ₹5000 to 9876543210 to claim ₹2 lakhs Urgent!,fraud,3933374,student,False,-0.6938870353440927,10
+EVT_0146,2026-02-02 17:39:32.899886,Hyderabad,Government subsidy scheme! Send ₹5000 to 9876543210 to claim ₹2 lakhs ,fraud,467186,general,True,-0.47847303722727386,10
+EVT_0148,2026-02-02 17:44:32.899886,Hyderabad,Government subsidy scheme! Send ₹5000 to 9876543210 to claim ₹2 lakhs...,fraud,2087516,elderly,False,-0.5948641191554754,10
+EVT_0152,2026-02-02 17:46:32.899886,Hyderabad,Government subsidy scheme! Send ₹5000 to 9876543210 to claim ₹2 lakhs!!,fraud,3427426,elderly,True,-0.47380772203656873,10
+EVT_0300,2026-02-02 18:10:32.899886,Pune,Complaint filed regarding fraud in Pune,fraud,515320,elderly,True,0.2027376991175529,-1
+EVT_0219,2026-02-02 19:10:32.899886,Kolkata,Alert: protest activity detected in Kolkata,protest,0,elderly,True,-0.39502507723820224,-1
+EVT_0256,2026-02-02 21:10:32.899886,Lucknow,Alert: fraud activity detected in Lucknow,fraud,552136,elderly,False,-0.6634920660622506,-1
+EVT_0271,2026-02-02 23:10:32.899886,Kolkata,Incident reported in Kolkata,protest,0,student,False,-0.05467605861175007,-1
+EVT_0065,2026-02-03 00:14:32.899886,Bangalore,Your KYC will expire! Update immediately at bit.ly/xyz or account blocked Please share.,fraud,3138622,student,False,-0.7870965408034611,3
+EVT_0068,2026-02-03 00:15:32.899886,Bangalore,Your KYC will expire! Update immediately at bit.ly/xyz or account blocked ,fraud,4350324,elderly,False,-0.5902128352313358,3
+EVT_0066,2026-02-03 00:36:32.899886,Bangalore,Your KYC will expire! Update immediately at bit.ly/xyz or account blocked,fraud,2452491,general,True,-0.2445628787907217,3
+EVT_0067,2026-02-03 00:38:32.899886,Bangalore,Your KYC will expire! Update immediately at bit.ly/xyz or account blocked,fraud,166670,elderly,True,-0.49294099863552454,3
+EVT_0069,2026-02-03 00:38:32.899886,Bangalore,Your KYC will expire! Update immediately at bit.ly/xyz or account blocked!!,fraud,23581,general,True,-0.7767947852927362,3
+EVT_0249,2026-02-03 02:10:32.899886,Lucknow,Investigation ongoing for fraud case in Lucknow,fraud,101721,general,True,-0.9848399952446658,-1
+EVT_0133,2026-02-03 03:14:32.899886,Bangalore,"You've won a lottery! Pay ₹10,000 processing fee to 9876543210 ",fraud,3844076,general,True,-0.46303782815818,8
+EVT_0132,2026-02-03 03:15:32.899886,Bangalore,"You've won a lottery! Pay ₹10,000 processing fee to 9876543210...",fraud,3388546,elderly,False,-0.4661167915255224,8
+EVT_0138,2026-02-03 03:21:32.899886,Bangalore,"You've won a lottery! Pay ₹10,000 processing fee to 9876543210!!",fraud,2647080,student,False,-0.5717574920540591,8
+EVT_0135,2026-02-03 03:25:32.899886,Bangalore,"You've won a lottery! Pay ₹10,000 processing fee to 9876543210 Please share.",fraud,3083963,elderly,True,-0.47290638237465504,8
+EVT_0137,2026-02-03 03:26:32.899886,Bangalore,"You've won a lottery! Pay ₹10,000 processing fee to 9876543210...",fraud,3282996,general,False,-0.6738793449276747,8
+EVT_0131,2026-02-03 03:30:32.899886,Bangalore,"You've won a lottery! Pay ₹10,000 processing fee to 9876543210 Urgent!",fraud,1316464,elderly,True,-0.4641497376173257,8
+EVT_0136,2026-02-03 03:32:32.899886,Bangalore,"You've won a lottery! Pay ₹10,000 processing fee to 9876543210 Urgent!",fraud,4451747,elderly,True,-0.38505452208589647,8
+EVT_0130,2026-02-03 03:41:32.899886,Bangalore,"You've won a lottery! Pay ₹10,000 processing fee to 9876543210 Please share.",fraud,779546,student,True,-0.5127907169220827,8
+EVT_0134,2026-02-03 03:42:32.899886,Bangalore,"You've won a lottery! Pay ₹10,000 processing fee to 9876543210 ",fraud,2981351,general,True,-0.340479021982758,8
+EVT_0276,2026-02-03 05:10:32.899886,Jaipur,Alert: protest activity detected in Jaipur,protest,0,general,True,0.2198859931828725,-1
+EVT_0253,2026-02-03 06:10:32.899886,Mumbai,Complaint filed regarding fraud in Mumbai,fraud,131904,elderly,False,0.3611184955562414,-1
+EVT_0230,2026-02-03 07:10:32.899886,Jaipur,Alert: protest activity detected in Jaipur,protest,0,student,True,0.1189224116361336,-1
+EVT_0240,2026-02-03 11:10:32.899886,Jaipur,Complaint filed regarding protest in Jaipur,protest,0,general,True,0.28051849179588517,-1
+EVT_0203,2026-02-03 15:15:32.899886,Lucknow,Protest march at Lucknow on 2026-02-05. Join us for justice!,protest,0,general,True,-0.15950325654956696,14
+EVT_0207,2026-02-03 15:16:32.899886,Lucknow,Protest march at Lucknow on 2026-02-05. Join us for justice!...,protest,0,student,False,-0.140639750479192,14
+EVT_0142,2026-02-03 15:22:32.899886,Hyderabad,Conflict escalating in Hyderabad area. Authorities alerted.,violence,0,elderly,True,-0.35139064594789926,9
+EVT_0200,2026-02-03 15:23:32.899886,Lucknow,Protest march at Lucknow on 2026-02-05. Join us for justice!,protest,0,general,True,-0.18761029289187833,14
+EVT_0202,2026-02-03 15:23:32.899886,Lucknow,Protest march at Lucknow on 2026-02-05. Join us for justice! Urgent!,protest,0,elderly,False,0.29424901486088645,14
+EVT_0201,2026-02-03 15:25:32.899886,Lucknow,Protest march at Lucknow on 2026-02-05. Join us for justice! Urgent!,protest,0,elderly,True,-0.13546777269583343,14
+EVT_0140,2026-02-03 15:27:32.899886,Hyderabad,Conflict escalating in Hyderabad area. Authorities alerted. ,violence,0,elderly,True,-0.7633686591779347,9
+EVT_0205,2026-02-03 15:32:32.899886,Lucknow,Protest march at Lucknow on 2026-02-05. Join us for justice!,protest,0,elderly,True,-0.014903842960888924,14
+EVT_0139,2026-02-03 15:38:32.899886,Hyderabad,Conflict escalating in Hyderabad area. Authorities alerted.,violence,0,elderly,False,-0.3979416806284533,9
+EVT_0204,2026-02-03 15:42:32.899886,Lucknow,Protest march at Lucknow on 2026-02-05. Join us for justice! Urgent!,protest,0,student,False,0.2816492416277349,14
+EVT_0141,2026-02-03 15:44:32.899886,Hyderabad,Conflict escalating in Hyderabad area. Authorities alerted. Urgent!,violence,0,general,True,-0.3259110366000315,9
+EVT_0206,2026-02-03 15:49:32.899886,Lucknow,Protest march at Lucknow on 2026-02-05. Join us for justice!,protest,0,general,True,-0.1063309840928183,14
+EVT_0213,2026-02-03 17:10:32.899886,Jaipur,Complaint filed regarding fraud in Jaipur,fraud,109406,general,True,-0.9119835381613612,-1
+EVT_0263,2026-02-03 21:10:32.899886,Hyderabad,Alert: violence activity detected in Hyderabad,violence,0,elderly,True,-0.9739734708886694,-1
+EVT_0288,2026-02-03 22:10:32.899886,Hyderabad,Alert: scam activity detected in Hyderabad,scam,35368,general,False,0.10505101021739005,-1
+EVT_0173,2026-02-03 22:13:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly. ,protest,0,general,True,0.19004539157889233,12
+EVT_0161,2026-02-03 22:14:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly. Urgent!,protest,0,elderly,False,-0.2142260668762241,12
+EVT_0166,2026-02-03 22:14:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly....,protest,0,student,True,-0.1061978266990656,12
+EVT_0153,2026-02-03 22:15:32.899886,Hyderabad,"You've won a lottery! Pay ₹10,000 processing fee to 9876543210!!",scam,556965,student,True,-0.08924604342649334,11
+EVT_0163,2026-02-03 22:19:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly.!!,protest,0,general,False,0.06930249321703624,12
+EVT_0172,2026-02-03 22:20:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly.,protest,0,general,False,-0.14406568332730268,12
+EVT_0154,2026-02-03 22:24:32.899886,Hyderabad,"You've won a lottery! Pay ₹10,000 processing fee to 9876543210",scam,544095,student,False,-0.1903924152445507,11
+EVT_0158,2026-02-03 22:25:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly. Please share.,protest,0,general,True,-0.0051962640846364705,12
+EVT_0156,2026-02-03 22:26:32.899886,Hyderabad,"You've won a lottery! Pay ₹10,000 processing fee to 9876543210",scam,2616457,elderly,False,-0.21717537197830517,11
+EVT_0157,2026-02-03 22:28:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly. Urgent!,protest,0,general,False,-0.2732300879715703,12
+EVT_0174,2026-02-03 22:29:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly. Urgent!,protest,0,student,False,-0.2391425268527123,12
+EVT_0160,2026-02-03 22:30:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly....,protest,0,student,False,-0.055563994034828534,12
+EVT_0167,2026-02-03 22:34:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly....,protest,0,elderly,False,-0.1725145065607676,12
+EVT_0155,2026-02-03 22:35:32.899886,Hyderabad,"You've won a lottery! Pay ₹10,000 processing fee to 9876543210 Urgent!",scam,3299344,general,False,-0.29063675028100916,11
+EVT_0164,2026-02-03 22:36:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly....,protest,0,elderly,False,-0.07940756129263432,12
+EVT_0170,2026-02-03 22:41:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly. Please share.,protest,0,general,False,0.06153143287432605,12
+EVT_0162,2026-02-03 22:42:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly.,protest,0,general,True,0.014339356875728126,12
+EVT_0171,2026-02-03 22:44:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly. ,protest,0,elderly,False,-0.07961134407105708,12
+EVT_0165,2026-02-03 22:47:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly.,protest,0,elderly,True,-0.027135985151254427,12
+EVT_0169,2026-02-03 22:48:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly.,protest,0,student,True,0.021594268621027535,12
+EVT_0168,2026-02-03 22:49:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly.!!,protest,0,general,False,-0.04331601297620746,12
+EVT_0159,2026-02-03 22:50:32.899886,Ahmedabad,Demonstration planned for Ahmedabad. Peaceful assembly. ,protest,0,elderly,False,-0.259032698915703,12
+EVT_0278,2026-02-03 23:10:32.899886,Jaipur,Alert: violence activity detected in Jaipur,violence,0,elderly,False,0.11850607892495812,-1
+EVT_0284,2026-02-04 00:10:32.899886,Chennai,Complaint filed regarding fraud in Chennai,fraud,98669,elderly,False,0.07585636344258107,-1
+EVT_0212,2026-02-04 04:10:32.899886,Pune,Incident reported in Pune,fraud,394359,general,True,-0.49846111261842396,-1
+EVT_0214,2026-02-04 06:10:32.899886,Bangalore,Incident reported in Bangalore,scam,69884,elderly,True,0.16119814349286132,-1
+EVT_0236,2026-02-04 06:10:32.899886,Ahmedabad,Incident reported in Ahmedabad,scam,610797,student,False,0.41320717285796826,-1
+EVT_0038,2026-02-04 06:11:32.899886,Jaipur,Violence feared at Jaipur following dispute. ,violence,0,student,False,-0.5872329972628499,1
+EVT_0027,2026-02-04 06:15:32.899886,Jaipur,Violence feared at Jaipur following dispute.,violence,0,general,True,-0.24305865030862484,1
+EVT_0034,2026-02-04 06:15:32.899886,Jaipur,Violence feared at Jaipur following dispute. Urgent!,violence,0,elderly,False,-0.49534561173886676,1
+EVT_0043,2026-02-04 06:17:32.899886,Jaipur,Violence feared at Jaipur following dispute.,violence,0,student,True,-0.6450232330839715,1
+EVT_0035,2026-02-04 06:17:32.899886,Jaipur,Violence feared at Jaipur following dispute. Urgent!,violence,0,general,True,-0.671627893172273,1
+EVT_0039,2026-02-04 06:22:32.899886,Jaipur,Violence feared at Jaipur following dispute....,violence,0,student,False,-0.6196139274695147,1
+EVT_0042,2026-02-04 06:23:32.899886,Jaipur,Violence feared at Jaipur following dispute.,violence,0,elderly,True,-0.6581761295331594,1
+EVT_0025,2026-02-04 06:25:32.899886,Jaipur,Violence feared at Jaipur following dispute....,violence,0,general,True,-0.4244977176613543,1
+EVT_0040,2026-02-04 06:26:32.899886,Jaipur,Violence feared at Jaipur following dispute. ,violence,0,elderly,True,-0.452201794876337,1
+EVT_0031,2026-02-04 06:30:32.899886,Jaipur,Violence feared at Jaipur following dispute.,violence,0,general,False,-0.34011034624322484,1
+EVT_0030,2026-02-04 06:31:32.899886,Jaipur,Violence feared at Jaipur following dispute. ,violence,0,general,False,-0.354599612619295,1
+EVT_0044,2026-02-04 06:32:32.899886,Jaipur,Violence feared at Jaipur following dispute. Urgent!,violence,0,elderly,False,-0.3350940576071266,1
+EVT_0045,2026-02-04 06:33:32.899886,Jaipur,Violence feared at Jaipur following dispute. Please share.,violence,0,general,False,-0.5527227789647738,1
+EVT_0047,2026-02-04 06:33:32.899886,Jaipur,Violence feared at Jaipur following dispute. Please share.,violence,0,student,True,-0.29922294097983915,1
+EVT_0033,2026-02-04 06:33:32.899886,Jaipur,Violence feared at Jaipur following dispute.,violence,0,general,False,-0.42587491908068315,1
+EVT_0046,2026-02-04 06:37:32.899886,Jaipur,Violence feared at Jaipur following dispute. ,violence,0,elderly,False,-0.6070282301412896,1
+EVT_0029,2026-02-04 06:38:32.899886,Jaipur,Violence feared at Jaipur following dispute.,violence,0,student,False,-0.39650227567461477,1
+EVT_0037,2026-02-04 06:39:32.899886,Jaipur,Violence feared at Jaipur following dispute. ,violence,0,elderly,True,-0.6399428805732369,1
+EVT_0032,2026-02-04 06:40:32.899886,Jaipur,Violence feared at Jaipur following dispute....,violence,0,student,False,-0.7030448848141619,1
+EVT_0041,2026-02-04 06:43:32.899886,Jaipur,Violence feared at Jaipur following dispute. Urgent!,violence,0,student,True,-0.5298015680443016,1
+EVT_0024,2026-02-04 06:45:32.899886,Jaipur,Violence feared at Jaipur following dispute....,violence,0,general,False,-0.7168598862748937,1
+EVT_0026,2026-02-04 06:46:32.899886,Jaipur,Violence feared at Jaipur following dispute.,violence,0,general,False,-0.7028972434575277,1
+EVT_0036,2026-02-04 06:46:32.899886,Jaipur,Violence feared at Jaipur following dispute.,violence,0,elderly,True,-0.7484637527065539,1
+EVT_0028,2026-02-04 06:49:32.899886,Jaipur,Violence feared at Jaipur following dispute.,violence,0,general,False,-0.6237930931756294,1
+EVT_0290,2026-02-04 07:10:32.899886,Pune,Complaint filed regarding fraud in Pune,fraud,922066,student,False,-0.4703418695884902,-1
+EVT_0266,2026-02-04 10:10:32.899886,Ahmedabad,Investigation ongoing for scam case in Ahmedabad,scam,524731,elderly,False,-0.12487103706782321,-1
+EVT_0254,2026-02-04 11:10:32.899886,Kolkata,Incident reported in Kolkata,scam,227958,student,True,0.11666778883793572,-1
+EVT_0245,2026-02-04 11:10:32.899886,Kolkata,Alert: fraud activity detected in Kolkata,fraud,231390,elderly,False,-0.7338635899682622,-1
+EVT_0185,2026-02-04 12:10:32.899886,Jaipur,Security concerns raised for event at Jaipur.,violence,0,elderly,True,-0.5067454731006831,13
+EVT_0189,2026-02-04 12:12:32.899886,Jaipur,Security concerns raised for event at Jaipur.!!,violence,0,student,False,-0.720387420004702,13
+EVT_0193,2026-02-04 12:13:32.899886,Jaipur,Security concerns raised for event at Jaipur.!!,violence,0,elderly,True,-0.26129774675918827,13
+EVT_0188,2026-02-04 12:13:32.899886,Jaipur,Security concerns raised for event at Jaipur.!!,violence,0,elderly,True,-0.487341660539838,13
+EVT_0198,2026-02-04 12:18:32.899886,Jaipur,Security concerns raised for event at Jaipur. ,violence,0,general,False,-0.693624984841618,13
+EVT_0186,2026-02-04 12:18:32.899886,Jaipur,Security concerns raised for event at Jaipur. Urgent!,violence,0,student,True,-0.48550137993494047,13
+EVT_0187,2026-02-04 12:18:32.899886,Jaipur,Security concerns raised for event at Jaipur.,violence,0,elderly,False,-0.36158485047473465,13
+EVT_0197,2026-02-04 12:19:32.899886,Jaipur,Security concerns raised for event at Jaipur.,violence,0,elderly,True,-0.532354812044969,13
+EVT_0181,2026-02-04 12:20:32.899886,Jaipur,Security concerns raised for event at Jaipur.,violence,0,general,True,-0.3179044452464954,13
+EVT_0177,2026-02-04 12:23:32.899886,Jaipur,Security concerns raised for event at Jaipur. ,violence,0,elderly,False,-0.20481401301914082,13
+EVT_0194,2026-02-04 12:24:32.899886,Jaipur,Security concerns raised for event at Jaipur....,violence,0,general,False,-0.5449923780065755,13
+EVT_0199,2026-02-04 12:25:32.899886,Jaipur,Security concerns raised for event at Jaipur.,violence,0,elderly,False,-0.748365088688655,13
+EVT_0182,2026-02-04 12:32:32.899886,Jaipur,Security concerns raised for event at Jaipur....,violence,0,student,False,-0.2627778860205905,13
+EVT_0195,2026-02-04 12:34:32.899886,Jaipur,Security concerns raised for event at Jaipur....,violence,0,general,False,-0.3234977951657085,13
+EVT_0183,2026-02-04 12:34:32.899886,Jaipur,Security concerns raised for event at Jaipur.!!,violence,0,general,True,-0.500659863393965,13
+EVT_0178,2026-02-04 12:36:32.899886,Jaipur,Security concerns raised for event at Jaipur.!!,violence,0,student,False,-0.25595444097269693,13
+EVT_0176,2026-02-04 12:37:32.899886,Jaipur,Security concerns raised for event at Jaipur. ,violence,0,elderly,True,-0.7705461081524612,13
+EVT_0190,2026-02-04 12:38:32.899886,Jaipur,Security concerns raised for event at Jaipur.,violence,0,general,False,-0.7654556015274016,13
+EVT_0179,2026-02-04 12:41:32.899886,Jaipur,Security concerns raised for event at Jaipur.!!,violence,0,student,False,-0.4470164093833617,13
+EVT_0184,2026-02-04 12:42:32.899886,Jaipur,Security concerns raised for event at Jaipur. Please share.,violence,0,elderly,True,-0.7322986293166683,13
+EVT_0180,2026-02-04 12:45:32.899886,Jaipur,Security concerns raised for event at Jaipur.,violence,0,elderly,False,-0.651072547041038,13
+EVT_0196,2026-02-04 12:46:32.899886,Jaipur,Security concerns raised for event at Jaipur.,violence,0,student,True,-0.7562948795405107,13
+EVT_0192,2026-02-04 12:46:32.899886,Jaipur,Security concerns raised for event at Jaipur. ,violence,0,student,False,-0.5452041055560214,13
+EVT_0175,2026-02-04 12:49:32.899886,Jaipur,Security concerns raised for event at Jaipur. Please share.,violence,0,elderly,True,-0.5987326337693456,13
+EVT_0191,2026-02-04 12:50:32.899886,Jaipur,Security concerns raised for event at Jaipur.,violence,0,elderly,False,-0.30661544732708385,13
+EVT_0279,2026-02-04 13:10:32.899886,Mumbai,Alert: fraud activity detected in Mumbai,fraud,12476,elderly,True,-0.9265931838626094,-1
+EVT_0275,2026-02-04 14:10:32.899886,Kolkata,Investigation ongoing for fraud case in Kolkata,fraud,903156,general,False,0.4148966783442254,-1
+EVT_0208,2026-02-04 14:10:32.899886,Jaipur,Investigation ongoing for scam case in Jaipur,scam,551059,general,False,0.2856557713303207,-1
+EVT_0220,2026-02-04 21:10:32.899886,Hyderabad,Alert: protest activity detected in Hyderabad,protest,0,elderly,True,-0.015314770308870518,-1
+EVT_0298,2026-02-04 23:10:32.899886,Delhi,Investigation ongoing for violence case in Delhi,violence,0,student,False,0.09901782380674962,-1
+EVT_0294,2026-02-05 00:10:32.899886,Delhi,Incident reported in Delhi,scam,928234,student,True,-0.3866032521329549,-1
+EVT_0210,2026-02-05 02:10:32.899886,Hyderabad,Investigation ongoing for scam case in Hyderabad,scam,163127,general,True,-0.9750617272452443,-1
+EVT_0225,2026-02-05 02:10:32.899886,Pune,Investigation ongoing for violence case in Pune,violence,0,student,False,0.1083280635133701,-1
+EVT_0259,2026-02-05 04:10:32.899886,Delhi,Complaint filed regarding fraud in Delhi,fraud,68763,general,True,-0.7718049321271059,-1
+EVT_0260,2026-02-05 07:10:32.899886,Delhi,Alert: scam activity detected in Delhi,scam,10400,elderly,True,0.47841482957198567,-1
+EVT_0264,2026-02-05 11:10:32.899886,Ahmedabad,Complaint filed regarding fraud in Ahmedabad,fraud,711508,student,True,-0.8869156412440791,-1
+EVT_0270,2026-02-05 11:10:32.899886,Ahmedabad,Investigation ongoing for protest case in Ahmedabad,protest,0,student,True,0.2784620461573084,-1
+EVT_0051,2026-02-05 13:13:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes.!!,violence,0,elderly,True,-0.2914777812536975,2
+EVT_0061,2026-02-05 13:14:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes. Please share.,violence,0,elderly,True,-0.6774563387303055,2
+EVT_0064,2026-02-05 13:15:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes.,violence,0,elderly,True,-0.7325639678676907,2
+EVT_0048,2026-02-05 13:22:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes. Urgent!,violence,0,elderly,False,-0.7914154560205466,2
+EVT_0053,2026-02-05 13:22:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes.,violence,0,general,True,-0.20126249955212705,2
+EVT_0059,2026-02-05 13:22:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes.,violence,0,student,False,-0.395070997992473,2
+EVT_0063,2026-02-05 13:23:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes.!!,violence,0,general,True,-0.4122588001332003,2
+EVT_0054,2026-02-05 13:25:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes....,violence,0,general,False,-0.5177960347352095,2
+EVT_0052,2026-02-05 13:27:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes.,violence,0,elderly,False,-0.7407666920618801,2
+EVT_0055,2026-02-05 13:28:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes. ,violence,0,elderly,True,-0.4510664704154225,2
+EVT_0058,2026-02-05 13:37:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes. ,violence,0,general,False,-0.3961045895592422,2
+EVT_0049,2026-02-05 13:37:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes.,violence,0,general,True,-0.5335137285032664,2
+EVT_0056,2026-02-05 13:39:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes....,violence,0,student,False,-0.6571220960299657,2
+EVT_0062,2026-02-05 13:39:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes.,violence,0,elderly,False,-0.5325002117322164,2
+EVT_0050,2026-02-05 13:40:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes.!!,violence,0,general,True,-0.7563785134473882,2
+EVT_0057,2026-02-05 13:41:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes.!!,violence,0,general,False,-0.6952400108504941,2
+EVT_0060,2026-02-05 13:47:32.899886,Delhi,Tensions rising in Delhi. Reports of clashes. Urgent!,violence,0,general,False,-0.38591673766363055,2
+EVT_0221,2026-02-05 14:10:32.899886,Chennai,Complaint filed regarding fraud in Chennai,fraud,757831,elderly,False,-0.9004123740560684,-1
+EVT_0246,2026-02-05 17:10:32.899886,Delhi,Incident reported in Delhi,protest,0,general,True,-0.7974158419798507,-1
+EVT_0282,2026-02-05 17:10:32.899886,Bangalore,Alert: fraud activity detected in Bangalore,fraud,706579,general,True,-0.3913265563266217,-1
+EVT_0242,2026-02-05 22:10:32.899886,Ahmedabad,Incident reported in Ahmedabad,scam,240143,elderly,True,-0.7093135577345248,-1
+EVT_0252,2026-02-05 23:10:32.899886,Bangalore,Complaint filed regarding scam in Bangalore,scam,499839,general,True,-0.5000151189682928,-1
+EVT_0231,2026-02-06 02:10:32.899886,Pune,Incident reported in Pune,violence,0,elderly,True,0.37554203064942016,-1
+EVT_0211,2026-02-06 04:10:32.899886,Delhi,Complaint filed regarding violence in Delhi,violence,0,student,False,-0.0976492070536854,-1
+EVT_0229,2026-02-06 04:10:32.899886,Kolkata,Incident reported in Kolkata,protest,0,general,False,0.10890082407035862,-1
+EVT_0239,2026-02-06 07:10:32.899886,Pune,Investigation ongoing for fraud case in Pune,fraud,770466,general,True,0.0037733560530925914,-1
+EVT_0233,2026-02-06 08:10:32.899886,Kolkata,Alert: fraud activity detected in Kolkata,fraud,330384,student,True,-0.7422460033544418,-1
+EVT_0227,2026-02-06 08:10:32.899886,Hyderabad,Complaint filed regarding violence in Hyderabad,violence,0,student,True,-0.3143474762700096,-1
+EVT_0215,2026-02-06 09:10:32.899886,Bangalore,Alert: scam activity detected in Bangalore,scam,4731,general,True,0.0015913822111170983,-1
+EVT_0277,2026-02-06 10:10:32.899886,Jaipur,Alert: violence activity detected in Jaipur,violence,0,general,False,-0.5502651415272022,-1
+EVT_0262,2026-02-06 14:10:32.899886,Bangalore,Investigation ongoing for violence case in Bangalore,violence,0,elderly,False,-0.15072269299814178,-1
+EVT_0273,2026-02-06 18:10:32.899886,Ahmedabad,Alert: scam activity detected in Ahmedabad,scam,53292,elderly,True,-0.4963861898535533,-1
+EVT_0297,2026-02-06 21:10:32.899886,Chennai,Incident reported in Chennai,violence,0,general,False,-0.8281124725646304,-1
+EVT_0223,2026-02-06 22:10:32.899886,Delhi,Alert: violence activity detected in Delhi,violence,0,student,True,0.07970356846087001,-1
+EVT_0111,2026-02-06 23:10:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!,protest,0,student,False,0.09007267322302642,6
+EVT_0017,2026-02-06 23:10:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210,fraud,3807255,general,True,-0.5795842867612448,0
+EVT_0098,2026-02-06 23:11:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely! Please share.,protest,0,general,True,0.024279248887745686,6
+EVT_0014,2026-02-06 23:12:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210 Please share.,fraud,3031928,general,True,-0.6891865602282137,0
+EVT_0004,2026-02-06 23:12:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210,fraud,4651499,general,False,-0.6067765636272825,0
+EVT_0001,2026-02-06 23:12:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210!!,fraud,608660,elderly,False,-0.4516160397978051,0
+EVT_0119,2026-02-06 23:12:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!...,protest,0,general,False,0.16796059790899565,6
+EVT_0104,2026-02-06 23:12:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!,protest,0,general,True,-0.02559965937767278,6
+EVT_0107,2026-02-06 23:14:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely! ,protest,0,elderly,False,0.141876926862671,6
+EVT_0002,2026-02-06 23:17:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210 Urgent!,fraud,2236797,general,True,-0.28331047679203036,0
+EVT_0114,2026-02-06 23:17:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!,protest,0,student,False,0.1571794320630699,6
+EVT_0100,2026-02-06 23:17:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!!!,protest,0,general,False,-0.21565005638963797,6
+EVT_0110,2026-02-06 23:18:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely! Urgent!,protest,0,student,True,-0.19860618376719208,6
+EVT_0121,2026-02-06 23:20:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely! Please share.,protest,0,student,True,-0.2699392355290006,6
+EVT_0112,2026-02-06 23:20:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely! ,protest,0,elderly,False,-0.06206112141877326,6
+EVT_0022,2026-02-06 23:22:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210,fraud,4831848,general,False,-0.5338552604401217,0
+EVT_0109,2026-02-06 23:23:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!!!,protest,0,elderly,False,0.03528726196097293,6
+EVT_0006,2026-02-06 23:23:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210,fraud,4489785,elderly,False,-0.5107884297120445,0
+EVT_0008,2026-02-06 23:24:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210!!,fraud,1963420,elderly,False,-0.7931244657111655,0
+EVT_0120,2026-02-06 23:24:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!,protest,0,student,False,0.044219980485877386,6
+EVT_0116,2026-02-06 23:24:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely! Urgent!,protest,0,general,True,0.19976418725041972,6
+EVT_0023,2026-02-06 23:25:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210,fraud,208302,student,True,-0.4967075746240556,0
+EVT_0117,2026-02-06 23:27:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely! ,protest,0,student,False,0.09153813048983656,6
+EVT_0108,2026-02-06 23:28:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely! Please share.,protest,0,student,True,0.22241245708593832,6
+EVT_0105,2026-02-06 23:28:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!...,protest,0,student,True,-0.02827967799569353,6
+EVT_0012,2026-02-06 23:29:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210...,fraud,4781751,elderly,False,-0.4753665566799294,0
+EVT_0103,2026-02-06 23:30:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!,protest,0,general,False,-0.02373777912865771,6
+EVT_0020,2026-02-06 23:31:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210 ,fraud,4352905,student,True,-0.7769468142397811,0
+EVT_0016,2026-02-06 23:32:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210 Urgent!,fraud,4896764,elderly,False,-0.5787948153549956,0
+EVT_0102,2026-02-06 23:32:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely! ,protest,0,general,True,-0.02976082836535987,6
+EVT_0013,2026-02-06 23:33:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210,fraud,4634439,elderly,True,-0.6853314313618684,0
+EVT_0097,2026-02-06 23:34:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely! ,protest,0,elderly,True,-0.17518019409015695,6
+EVT_0010,2026-02-06 23:34:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210 Please share.,fraud,4206550,student,False,-0.7477284922051798,0
+EVT_0005,2026-02-06 23:34:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210 Urgent!,fraud,625424,student,True,-0.5038253296737234,0
+EVT_0007,2026-02-06 23:36:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210,fraud,4769057,general,True,-0.7809657830770129,0
+EVT_0101,2026-02-06 23:37:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!,protest,0,general,True,0.16954970236350358,6
+EVT_0113,2026-02-06 23:38:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely! ,protest,0,elderly,False,-0.15386655230345525,6
+EVT_0019,2026-02-06 23:40:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210...,fraud,1947555,general,False,-0.5859196566876795,0
+EVT_0018,2026-02-06 23:43:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210!!,fraud,2010928,elderly,False,-0.6707709325164861,0
+EVT_0021,2026-02-06 23:43:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210 ,fraud,2081403,student,False,-0.27492794300705936,0
+EVT_0011,2026-02-06 23:45:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210,fraud,4424518,student,True,-0.2534459545619583,0
+EVT_0009,2026-02-06 23:46:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210,fraud,325596,elderly,True,-0.7863322527594404,0
+EVT_0115,2026-02-06 23:48:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!...,protest,0,student,False,-0.2916923937193306,6
+EVT_0003,2026-02-06 23:48:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210,fraud,1035746,student,False,-0.7198737861915776,0
+EVT_0118,2026-02-06 23:49:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!...,protest,0,elderly,True,0.07946470281370721,6
+EVT_0099,2026-02-06 23:49:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!...,protest,0,general,True,0.039051629458410564,6
+EVT_0106,2026-02-06 23:50:32.899886,Hyderabad,Gathering at Hyderabad to demand action. Share widely!,protest,0,student,False,0.22980923303830986,6
+EVT_0015,2026-02-06 23:50:32.899886,Bangalore,Investment opportunity! Double your money in 30 days. Contact 9876543210 ,fraud,4195487,elderly,False,-0.3279994712556445,0

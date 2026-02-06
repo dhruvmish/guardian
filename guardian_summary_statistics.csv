@@ -1,0 +1,6 @@
+,event_id,risk_score,risk_score,risk_score,confidence,estimated_financial_loss,cluster_size
+,count,mean,min,max,mean,sum,mean
+risk_level,,,,,,,
+HIGH,71,0.774,0.702,0.895,0.912,104534966,23.676
+LOW,32,0.353,0.261,0.4,0.769,3057339,9.719
+MEDIUM,197,0.56,0.4,0.697,0.85,121046312,17.736
